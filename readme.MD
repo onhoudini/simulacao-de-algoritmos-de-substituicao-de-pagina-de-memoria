@@ -2,6 +2,10 @@
 
 Trabalho feito para a disciplina de Sistemas Operacionais para simular políticas de substituição de páginas. A ideia é rodar traces de endereços e contar falhas de página usando FIFO e LRU.
 
+## Observação importante
+
+Os traces utilizados neste trabalho foram retirados do repositório: https://www.inf.unioeste.br/~marcio/SO/trace/, e o trabalho realizado na disciplina foi feito baseado no trabalho relacionado: https://www.inf.unioeste.br/~marcio/SO/Trabalho2Bim.pdf. 
+
 ## Como funciona
 
 - Cada linha do trace tem um endereço (hex) e um tipo de acesso (R/W). O código usa só o endereço.
